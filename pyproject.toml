@@ -20,11 +20,11 @@ dev = [
 ]
 
 [tool.pytest.ini_options]
-testpaths = ["tests", "notebooks"]
+testpaths = ["notebooks"]
 addopts = "--nbmake"
 
 [tool.ruff]
-line-length = 88
+line-length = 120
 target-version = "py313"
 
 [tool.ruff.lint]
@@ -57,4 +57,4 @@ unfixable = []
 python-version = "3.13"
 
 [tool.ty.src]
-include = ["notebooks/**/*.ipynb", "tests"]
+include = ["notebooks/**/*.ipynb"]

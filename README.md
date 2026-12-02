@@ -15,7 +15,7 @@ uv sync
 
 ```sh
 uv run jupyter lab  # open the notebooks
-uv run pytest       # run the tests and execute every notebook
+uv run pytest       # execute every notebook
 uv run ruff check   # lint
 uv run ty check     # type check
 ```
