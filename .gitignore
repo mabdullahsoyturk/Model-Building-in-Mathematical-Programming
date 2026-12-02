@@ -1,2 +1,20 @@
 # Book (copyrighted, do not commit)
 model_building_in_mathematical_programming.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# GAMS / GAMSPy outputs
+*.gdx
+*.lst
+*.log
+225*/
+
+AGENTS.md

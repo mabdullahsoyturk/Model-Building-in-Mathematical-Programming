@@ -1,0 +1,60 @@
+[project]
+name = "model-building-in-mathematical-programming"
+version = "0.1.0"
+description = "GAMSPy translations of the exercises in H. Paul Williams' Model Building in Mathematical Programming"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gamspy>=1.30.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.6",
+    "nbmake>=1.5.5",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+    "ty>=1.0.0",
+    "prek>=0.5.12",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "notebooks"]
+addopts = "--nbmake"
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = [
+    "E",        # pycodestyle error
+    "W",        # pycodestyle warning
+    "F",        # Pyflakes
+    "UP",       # pyupgrade
+    "B",        # flake8-bugbear
+    "SIM",      # flake8-simplify
+    "I",        # isort
+    "PIE",      # flake8-pie
+    "PLR1714",  # Consider merging multiple comparisons
+    "RUF",      # Ruff-specific rules
+    "TC",       # flake8-type-checking
+    "C4",       # flake8-comprehensions
+    "PLC0207",  # missing-maxsplit-arg
+    "PLC0208",  # iteration-over-set
+    "PLE",      # Pylint error rules
+    "PGH003",   # blanket-type-ignore
+    "ANN",      # flake8-annotations
+    "C901",     # complex-structure
+]
+
+# Allow fix for all enabled rules (when `--fix`) is provided.
+fixable = ["ALL"]
+unfixable = []
+
+[tool.ty.environment]
+python-version = "3.13"
+
+[tool.ty.src]
+include = ["notebooks/**/*.ipynb", "tests"]
